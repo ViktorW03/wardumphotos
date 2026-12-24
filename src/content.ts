@@ -99,4 +99,23 @@ export const GALLERIES: readonly Gallery[] = [
       { file: 'DSC01806', w: 1333, h: 2000, alt: 'Grey concrete houses on a wet street under an overcast sky' },
     ],
   },
+  {
+    id: 'portraits',
+    title: 'Portraits',
+    year: '2026',
+    cover: 'DSC02240',
+    photos: [
+      { file: 'DSC02240', w: 1333, h: 2000, alt: 'A woman with long dark hair, hands raised behind her head, against cream cupboards' },
+      { file: 'DSC02236', w: 1333, h: 2000, alt: 'A woman in warm yellow light with both hands in her long dark hair, looking aside' },
+      { file: 'DSC02237', w: 1333, h: 2000, alt: 'A woman in warm yellow light with her eyes closed and hands behind her neck' },
+      { file: 'DSC02243', w: 2000, h: 1333, alt: 'A woman with long dark hair looking back over her bare shoulder' },
+      { file: 'DSC02245', w: 2000, h: 1333, alt: 'A woman in profile turning her eyes to the camera, dark hair down her back' },
+      { file: 'DSC02255', w: 2000, h: 1333, alt: 'A woman in a black baker boy cap facing the camera with a level gaze' },
+      { file: 'DSC02256', w: 2000, h: 1333, alt: 'A woman in a black baker boy cap looking down with her head tilted' },
+      { file: 'DSC02257', w: 2000, h: 1333, alt: 'A woman in a black baker boy cap tilting her head toward the camera' },
+      { file: 'DSC02263', w: 2000, h: 1333, alt: 'A woman in a black baker boy cap glancing down over her shoulder' },
+      { file: 'DSC02264', w: 2000, h: 1333, alt: 'A woman in a black baker boy cap looking straight into the camera' },
+    ],
+  },
 ];
+

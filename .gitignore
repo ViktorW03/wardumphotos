@@ -4,6 +4,7 @@ originals/
 
 node_modules/
 dist/
+site/
 entries.txt
 
 # Build output. Regenerate with ./build-images.sh and npm run build.
